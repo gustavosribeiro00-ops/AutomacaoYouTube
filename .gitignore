@@ -1,0 +1,26 @@
+﻿# Credenciais e dados sensiveis
+client_secret.json
+token.pickle
+metadados.json
+.env
+
+# Ambiente virtual e cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Videos e audio
+*.mp4
+*.mov
+*.mp3
+*.wav
+
+*.json
+!metadados_exemplo.json
+
+*.json
+!metadados_exemplo.json
+
+*.json
+!metadados_exemplo.json
